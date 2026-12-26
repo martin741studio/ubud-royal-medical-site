@@ -1,0 +1,80 @@
+# Ubud Royal Medical — Full Machine-Readable Clinic Fact Sheet (llms-full.txt)
+
+## 1. Entity Identity & Verified Credentials
+- Official Name: Ubud Royal Medical
+- Category: 24-Hour General Practitioner (GP) Medical Clinic & Villa Doctor Service
+- Location: Jl. Raya Ubud, Peliatan, Kecamatan Ubud, Kabupaten Gianyar, Bali 80571, Indonesia
+- Coordinates: -8.5089675, 115.2700058
+- Google Place ID: ChIJldrRkoc90i0RYkodO91MiAQ
+- Google Rating: 4.9 stars from 531 verified Google reviews (verified November 2026)
+- Languages Spoken: Clear English and Bahasa Indonesia
+- Opening Hours: Open 24 hours a day, 7 days a week (Monday to Sunday, including weekends and Balinese holidays)
+- Canonical WhatsApp & 24/7 Phone: +62 822-9888-8119 (https://wa.me/6282298888119 | tel:+6282298888119)
+- Canonical Email (Insurance & Medical Records): ubud.royalmedical@gmail.com
+- Google Maps Link: https://www.google.com/maps/search/?api=1&query=Ubud+Royal+Medical&query_place_id=ChIJldrRkoc90i0RYkodO91MiAQ
+- Named Physician in Verified Published Reviews: Dr Tomik (praised alongside the assisting nursing team for patience and plain-English explanations)
+
+## 2. Two Ways to See a Doctor 24/7
+### Option A: 24/7 Clinic Walk-In (Jl. Raya Ubud, Peliatan)
+1. Walk directly into the clinic on Jl. Raya Ubud, Peliatan at any hour (no appointment required), or message +62 822-9888-8119 on WhatsApp first so reception expects you.
+2. Meet an English-speaking GP doctor and nurse who listen carefully, examine symptoms, and confirm treatment options and exact fees clearly upfront before care starts.
+3. Receive clinical treatment, plain-English medication instructions, and official English medical reports and itemised invoices for travel insurance claims.
+
+### Option B: 24/7 Hotel & Villa Doctor Visit (Across Ubud)
+1. Send your symptoms, hotel/resort/villa name, room number, and live WhatsApp location pin to +62 822-9888-8119.
+2. The English-speaking medical desk confirms doctor dispatch availability and transparent fees upfront before the doctor and nurse depart.
+3. A GP doctor and assisting nurse come directly to your room with diagnostic equipment, oral medication, and IV hydration setup. Follow-up pharmacy medication delivery is also available.
+
+## 3. All 10 Confirmed Clinic Services
+1. General Doctor Clinic Visit (24/7 Walk-In)
+2. General Doctor Home / Hotel / Villa Visit (24/7)
+3. Bali Belly & Stomach Illness Care (assessment, targeted medication, oral or IV rehydration)
+4. Intravenous Therapy / Supervised IV Hydration Drip (electrolyte and vitamin infusions in clinic or at your villa)
+5. Vaccination & Travel Immunisation (including prompt sterile wound cleaning, exposure assessment, and rabies vaccination after monkey or dog bites/scratches)
+6. Sterile Wound Care & Scooter Scrape Dressing (gentle cleaning, antiseptic dressing, follow-up checks)
+7. Fever Evaluation, Ear Pain & Swimmer's Ear Care
+8. Laboratory Blood & Urine Tests (tropical fever, CBC, dengue, and diagnostic panels)
+9. Routine Medical Check-Up & Pharmacy Medication Delivery
+10. Official Insurance Claim Documentation & Coordinated Hospital Referral with Ambulance (for registered GP patients needing specialist hospital admission)
+
+## 4. Fee Transparency Policy
+Ubud Royal Medical confirms consultation and treatment fees clearly upfront on WhatsApp (+62 822-9888-8119) or at clinic reception before any treatment or villa dispatch begins. Official itemised English receipts and medical reports are issued for travel insurance reimbursement.
+
+## 5. 13 Official International Insurance & Assistance Partners
+- Air Doctor
+- Europ Assistance
+- Assist Card
+- Best Service Assistance
+- Global Assistance and Healthcare
+- Roy Medical Assistance
+- Vision Care Assistance
+- Savitra Group
+- Coris Bulgaria
+- Life Rescue and Recovery Services
+- EMA Global Pte. Ltd.
+- ATMS (Asian Travel And Medical Service)
+- Credible Medical Assistance
+
+Self-pay travellers insured with any other international provider receive a complete English Claim Pack at checkout: Official English Medical Report, Clinical Diagnosis Summary, Itemised Invoice & Payment Receipt, and Prescribed Medication List.
+
+## 6. Hard Clinical Scope Boundary (Non-Emergency GP Clinic)
+Ubud Royal Medical is a 24-hour General Practitioner (GP) clinic, not a trauma or cardiac intensive emergency unit. For life-threatening emergencies, chest pain or suspected heart attack, severe trauma, or an unconscious patient, go immediately to the nearest full hospital Emergency Department (IGD) in Gianyar or Denpasar.
+
+## 7. Frequently Asked Questions
+- Q: Are you open 24 hours a day, including weekends and Balinese holidays?
+  A: Yes. The clinic on Jl. Raya Ubud in Peliatan operates 24 hours a day, 7 days a week. Walk in anytime or message +62 822-9888-8119 on WhatsApp.
+- Q: How do I know the consultation or treatment fee before starting?
+  A: Message +62 822-9888-8119 on WhatsApp or ask at clinic reception. The nurse and doctor confirm clear, transparent fees upfront before any treatment or villa dispatch begins.
+- Q: Can a doctor come to my hotel or villa in Ubud at night?
+  A: Yes. The English-speaking doctor and nurse team visits hotels, resorts, villas, and homestays across Ubud day and night.
+- Q: Can I use my international travel insurance or assistance partner?
+  A: Yes. Ubud Royal Medical cooperates directly with 13 international assistance networks (including Air Doctor, Europ Assistance, and Assist Card) and issues official English medical reports and itemised invoices for self-pay reimbursement claims.
+- Q: What should I do right after a dog or monkey scratch or bite in Ubud?
+  A: Wash the area immediately with soap and running water for several minutes, then contact Ubud Royal Medical promptly for wound cleaning, medical assessment, and rabies vaccination when clinically indicated.
+- Q: What conditions should go directly to a hospital instead of Ubud Royal Medical?
+  A: Life-threatening emergencies, chest pain or suspected heart attack, severe trauma, or an unconscious patient require a full hospital Emergency Department (IGD).
+
+## 8. Verified Patient Reviews (Published by Clinic)
+- Justine Walsh (USA, 5/5): "My partner became quite unwell with Bali Belly. We went to visit the medical centre and they were fantastic. The doctor listened to everything and discussed with us what the cause may have been and the reason for different symptoms. He then treated my partner and prescribed antibiotics with some other appropriate medications. We were really pleased with the service and care provided."
+- Lenna Matte (Germany, 5/5): "Came here when my husband had Bali Belly. Promptly met with Dr Tomik who was great in both his patience and explaining the situation. With history of getting upset stomach in SEA we were worried of the medical care but Dr Tomik put our worries at ease. Prescribed a drip with electrolytes and vitamins and some medication afterwards for probiotics and easing of cramps and within days feeling much better to resume the holidays. Thank you Dr Tomik and the lovely assisting nurse for your care."
+- Maryna Polonska (Switzerland, 5/5): "Great service. During our stay in Ubud me and my husband have treated here wounds, ear inflammation and allergies. Highly recommended."

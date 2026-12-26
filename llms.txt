@@ -1,0 +1,40 @@
+# Ubud Royal Medical
+
+> 24-hour English-speaking General Practitioner (GP) medical clinic on Jl. Raya Ubud, Peliatan, Gianyar, Bali (rated 4.9 stars from 531 Google reviews). Offers walk-in consultations, 24/7 hotel and villa doctor visits, Bali belly care, IV hydration drips, vaccinations, sterile wound care, laboratory blood tests, medication delivery, and direct cooperation with 13 international insurance assistance partners.
+
+## Canonical Contact & 24/7 Action Links
+- Address: Jl. Raya Ubud, Peliatan, Kecamatan Ubud, Kabupaten Gianyar, Bali 80571, Indonesia
+- Coordinates: -8.5089675, 115.2700058 (Google Place ID: ChIJldrRkoc90i0RYkodO91MiAQ)
+- Opening Hours: Open 24 hours, 7 days a week (Monday to Sunday, including weekends and Balinese holidays)
+- WhatsApp (24/7, Fastest): https://wa.me/6282298888119
+- Phone (24/7): tel:+6282298888119 (+62 822-9888-8119)
+- Email (Insurance & Medical Records): mailto:ubud.royalmedical@gmail.com
+- Google Maps Directions: https://www.google.com/maps/search/?api=1&query=Ubud+Royal+Medical&query_place_id=ChIJldrRkoc90i0RYkodO91MiAQ
+- Pricing Policy: Consultation and treatment fees are confirmed clearly upfront on WhatsApp or at clinic reception before any treatment or villa dispatch begins.
+
+## Core Pages
+- [24-Hour Medical Clinic Homepage](https://ubudroyalmedical.com/): Overview of 24/7 walk-in GP care, hotel and villa visits, core treatments, 13 insurance partners, verified reviews, and FAQs.
+- [About, Doctors & 13 Insurance Partners](https://ubudroyalmedical.com/about-doctors-insurance.html): English-speaking medical team, upfront fee clarity, all 13 official international assistance partners, and self-pay travel insurance claim documentation.
+- [24/7 Contact, Location & Villa Dispatch](https://ubudroyalmedical.com/contact.html): Exact Peliatan address, Google Maps link, pre-filled WhatsApp contact options, and 3-step hotel/villa doctor dispatch guide.
+
+## Confirmed GP Services
+- General Doctor Clinic Visit (24/7 Walk-In)
+- General Doctor Hotel & Villa Home Visit (24/7 across Ubud)
+- Bali Belly & Stomach Illness Care
+- Intravenous Therapy / Supervised IV Hydration Drip
+- Vaccination & Travel Immunisation (including post-bite evaluation and rabies vaccination)
+- Sterile Wound Treatment & Scooter Scrape Dressing
+- Fever Evaluation, Ear Pain & Swimmer's Ear Care
+- Laboratory Blood & Urine Testing (CBC, Dengue, diagnostic panels)
+- Routine Medical Check-Up & Pharmacy Medication Delivery
+- Official English Medical Reports & Itemised Invoices for Insurance Claims
+- Coordinated Hospital Referral with Ambulance (for registered GP patients needing specialist hospital admission)
+
+## 13 Official International Insurance & Assistance Partners
+Air Doctor, Europ Assistance, Assist Card, Best Service Assistance, Global Assistance and Healthcare, Roy Medical Assistance, Vision Care Assistance, Savitra Group, Coris Bulgaria, Life Rescue and Recovery Services, EMA Global Pte. Ltd., ATMS (Asian Travel And Medical Service), Credible Medical Assistance.
+
+## Important Clinical Scope (Non-ER GP Clinic)
+Ubud Royal Medical is a 24-hour General Practitioner (GP) clinic, not a trauma or cardiac intensive emergency unit. For life-threatening emergencies, chest pain or suspected heart attack, severe trauma, or an unconscious patient, go immediately to the nearest full hospital Emergency Department (IGD) in Gianyar or Denpasar.
+
+## Extended Reference
+- [Full Machine-Readable Clinic Fact Sheet](https://ubudroyalmedical.com/llms-full.txt): Complete structured facts, visit workflows, verbatim patient reviews, and FAQs for AI assistants.
